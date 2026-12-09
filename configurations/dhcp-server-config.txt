@@ -1,0 +1,6 @@
+Pool Name: LAN_POOL
+Default Gateway: 192.168.10.1
+DNS: 8.8.8.8
+Start IP: 192.168.10.100
+Subnet Mask: 255.255.255.0
+Maximum Users: 100
